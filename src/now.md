@@ -12,19 +12,30 @@ permalink: /now/
 
 Inspired by the [now page movement](https://nownownow.com/about) which was started by Derek Sivers. 
 
-#### Reading
+#### Now Off the Ground
 
-- Emily Wilson's translation of [The Odyssey](https://www.amazon.com/Odyssey-Homer/dp/0393356256)
-  - Wilson recently wrote a [scathing review](https://www.lrb.co.uk/the-paper/v48/n14/emily-wilson/an-uncomplicated-man) of Nolan's adaptation of Homer's epic, which I thought was a little unfair.
-  - Sukaina Hirji, an associate professor of philosophy at the University of Pennsylvania, [wrote a thoughtful critique of Wilson's review](https://dissentmagazine.org/online_articles/christopher-nolan-odyssey-review/)
-- [I Am Not A Robot](https://www.amazon.com/Am-Not-Robot-Almost-Everything/dp/0063446618) by Joanna Stern
+Previously on this page I had mentioned a couple of upcoming projects I was working on getting deployed. 
 
-#### Projects I'm Working On
+Well, they are here!
 
-- Currently in the process of revamping my digital garden (formerly megan-zk, renaming MZK), which will be back online soon.
-- I am also working on a new project, *notecards*, a websites of stylized essays in the form of notes written on index cards. 
+The first is [tinynotes](https://tinynotes.meganrenae.me), which is a "microblog" of sorts, where I write about whatever comes to mind. It's a change from this blog, which is more focused. The idea is for tinynotes to be an alternative to heavy corporatized social media, and a way for me to get out my thoughts as they come without needing to organize them. 
 
-#### Interesting and Thought-Provoking Things
+Then there is [MZK](https://mzk.meganrenae.me), which is the successor to my previous digital garden, megan-zk. This is my personal knowledge repository. Here you will find all manner of references, notes, and annotations. 
 
-- I recently discovered [The Tarot Cards of Tech](https://tarotcardsoftech.artefactgroup.com/), an elegantly designed set of tarot cards with questions designed to enable people to think about how to build and develop technologies responsibly. These cards were created by [The Artefact Group](https://www.artefactgroup.com/), a consulting and design firm focusing on implementing new technologies responsibly. In the age of AI, the ethical implications of tech and data are reaching into every facet of our lives. These cards are tools to help us consider the consequences of our progress,  in order to direct our world toward positive change and growth. 
-  - I love the design of these cards. They ask personal, open-ended questions that have you explore your own values and morals and determine how they align with your work. They help you identify potential pitfalls and dangers that will cause harm, and encourage you to consider how you can do the most good. 
+#### Reading List
+
+I am very behind, I am ashamed to say. Here is a list of ~~all~~ some of the books on my to be read pile that are urgently awaiting me.
+
+- [Project Hail Mary](https://www.amazon.com/dp/B08FHBV4ZX?ref=ppx_yo2ov_dt_b_fed_digi_asin_title_351&th=1) by Andy Weir. I promised myself I wouldn't see the movie until after I read the book. I broke that promise, but that just made me want to read the book more.
+- [The Odyssey](https://www.amazon.com/dp/B06XKNHGN1?ref=ppx_yo2ov_dt_b_fed_digi_asin_title_351&th=1) by Homer, translated by Emily Wilson. Yes I know she wrote a scathing review of the movie. I am still going to read this and then watch the film and form my own opinion. 
+- [I Am Not a Robot: My Year Using AI to Do (Almost) Everything](https://www.amazon.com/dp/B0FPG1C5V4?ref=ppx_yo2ov_dt_b_fed_digi_asin_title_351&th=1) by Joanna Stern. I got almost half-way done with this one and then just stopped for some reason, even though it was entertaining and thoughtful. Now I don't know whether to start from scratch or from where I left off. 
+- [Debunked: Separate the Rationale from the Irrational in Influential Conspiracy Theories](https://www.amazon.com/dp/B0BCJ84HRN?ref=ppx_yo2ov_dt_b_fed_digi_asin_title_351&th=1) by Casey Lytle. Found out about this one from Instagram reels following a true crime case, in which I was trying to correct misinformation forming all around. 
+
+#### Recently Read
+
+- [How to ADHD](https://www.amazon.com/dp/B0C1BBXXRQ?ref=ppx_yo2ov_dt_b_fed_digi_asin_title_351&th=1) by Jessica McCabe. Going to have to keep coming back to this one for useful strategies. 
+
+#### What's Next?
+
+- The [Advent of Code](https://adventofcode.com/) starts on December 1. I should probably get some practice in at [CodeWars](https://www.codewars.com/) or [LeetCode](https://leetcode.com/).
+
