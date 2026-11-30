@@ -38,4 +38,5 @@ I am very behind, I am ashamed to say. Here is a list of ~~all~~ some of the boo
 #### What's Next?
 
 - The [Advent of Code](https://adventofcode.com/) starts on December 1. I should probably get some practice in at [CodeWars](https://www.codewars.com/) or [LeetCode](https://leetcode.com/).
+- 
 
