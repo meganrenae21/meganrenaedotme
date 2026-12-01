@@ -4,7 +4,7 @@ title: "Why I have three websites now"
 date: 2026-11-30
 permalink: posts/why-I-have-three-websites-now.html
 tags: [blogging, webdev, indie-web, knowledge-management]
-comments_url: 
+comments_url: https://komments.cloud/e7f6c8aea5aba63d1fdfda
 ---
 
 You may have noticed that I have a couple of new slash pages[^1], [/ai](/ai/) and [/exits](/exits/). My AI page describes my personal AI policy as it pertains to this website, and my exits page has links to my two other websites on the meganrenae.me domain, which have recently launched:
