@@ -1,0 +1,8 @@
+- name: IndieWeb Webring
+  prefix: An
+  suffix: 🕸💍
+  link: https://xn--sr8hvo.ws
+  prev_link: https://xn--sr8hvo.ws/previous
+  prev_text: ←
+  next_text: →
+  next_link: https://xn--sr8hvo.ws/next

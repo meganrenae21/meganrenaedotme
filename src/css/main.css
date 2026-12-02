@@ -646,6 +646,29 @@ td, th {
   padding: 0.5em;
 }
 
+.webrings {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1em; 
+  justify-self: center;
+  padding: 1em 0;
+}
+
+.wr {
+  border: 2px dotted var(--magenta-mid-light);
+  color: var(--magenta-light);
+  padding: 0.4em 1em;
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-evenly;
+  gap: 0.2em;
+  font-size: 14px;
+}
+
 
 @media (width > 400px) {
   #terminal {

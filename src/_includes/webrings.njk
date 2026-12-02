@@ -1,0 +1,12 @@
+<p class="webrings">
+    {% for webring in webrings %}
+    <span class="wr">
+    <a href="{{ webring.prev_link }}">{{ webring.prev_text }}</a>
+    {% if webring.prefix %}{{ webring.prefix }}{% endif %} <a href="{{ webring.link }}">{{ webring.name }}</a> {% if webring.suffix %}{{ webring.suffix}}{% endif %}
+    {% if webring.random_link %}
+    <a href="{{ webring.random_link }}">{{ webring.random_text }}</a> 
+    {% endif %}
+    <a href="{{ webring.next_link }}">{{ webring.next_text }}</a>
+    </span>
+    {% endfor %}
+</p>
