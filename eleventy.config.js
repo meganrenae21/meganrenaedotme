@@ -66,6 +66,28 @@ export default function (eleventyConfig) {
         return [...tags].sort();
     })
 
+    eleventyConfig.addCollection("challenges", function (collectionsApi) {
+        const challenges = new Set()
+        collectionsApi.getAll().forEach(function (item) {
+            if ("challenge" in item.data) {
+                challenges.add(item.data.challenge)
+            }
+        })
+        return [...challenges].sort();
+    })
+
+    eleventyConfig.addCollection("challengeEntries", function (collectionsApi) {
+        return collectionsApi.getAllSorted().filter(function (item) {
+            return "challenge" in item.data && "entry" in item.data
+        })
+    })
+
+    eleventyConfig.addCollection("challengeHeaders", function (collectionsApi) {
+        return collectionsApi.getAllSorted().reverse().filter(function (item) {
+            return "challenge" in item.data && !("entry" in item.data)
+        })
+    })
+
     eleventyConfig.addDataExtension("yaml", (contents) => YAML.parse(contents));
     eleventyConfig.addDataExtension("yml", (contents) => YAML.parse(contents));
 
@@ -112,8 +134,16 @@ export default function (eleventyConfig) {
         .fromJSDate(dateObj, {zone: "utc"})
         .toFormat("LLL dd yyyy");
     })
+    eleventyConfig.addFilter("dayNum", (dateObj) => {
+        return DateTime
+        .fromJSDate(dateObj, {zone: "utc"})
+        .toFormat("d");
+    })
     eleventyConfig.addFilter("where", function(array, key, value) {
         return array.filter(item => item[key] === value);
+    })
+    eleventyConfig.addFilter("whereData", function(array, key, value) {
+        return array.filter(item => item.data[key] === value);
     })
 
     eleventyConfig.addPlugin(feedPlugin, {

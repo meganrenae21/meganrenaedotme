@@ -1,0 +1,15 @@
+<nav role="navigation" class="challenge-navigation">
+        {% set entries = collections.challengeEntries | whereData("challenge", challenge) | sort(false, false, entry) %}
+        {% set headers = collections.challengeHeaders | whereData("challenge", challenge) %}
+        {% set header = headers[0] %}
+        {% set index = entry - 1 %}
+        {% if index  > 0 %}
+            {% set prev = entries[index - 1] %}
+            <span> <a href="{{ prev.url }}">Previous Day</a></span>
+        {% endif %}
+        <span> <a href="{{ header.url }}">{{ header.data.title }}</a></span>
+        {% if entry < entries | length %}
+            {% set next = entries[index + 1] %}
+            <span> <a href="{{ next.url }}">Next Day</a></span>
+        {% endif %}
+</nav>

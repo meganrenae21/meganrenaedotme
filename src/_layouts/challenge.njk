@@ -1,0 +1,13 @@
+---
+layout: page.njk
+---
+
+<ul class="todo-list">
+    <li> <strong><i class="{{ icon }}"></i> {{ title }}</strong></li>
+
+    {% set entries = collections.challengeEntries | whereData("challenge", challenge) %}
+
+    {% for entry in entries %}
+    <li class="{{ entry.data.status }}"> <a href="{{ entry.url }}">Day {{ entry.data.entry }}: {{ entry.data.subtitle }}</a></li>
+    {% endfor %}
+</ul>

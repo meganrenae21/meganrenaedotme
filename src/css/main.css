@@ -129,23 +129,24 @@ a:hover {
 
 pre {
   width: 100%;
-  overflow-x: auto;
+  overflow: auto;
   margin: 0 !important;
   position: relative;
   line-height: 1 !important;
   padding: 1em 0.5em !important;
+  max-height: 450px;
 }
 
 .codeblock {
   width: 80%;
   align-self: center;
-  overflow-x: auto;
   border: 1px dashed var(--yellow);
   padding: 0 !important;
   position: relative;
   border: 1px dashed var(--yellow);
   margin: 0.5em;
 }
+
 
 
 .codeblock::before {
@@ -242,7 +243,6 @@ code:not(pre code) {
   color: var(--yellow);
   font-size: 15px;
   border: 1px dotted var(--yellow);
-  padding: 0.2em;
 }
 
 main {
@@ -262,6 +262,33 @@ ul {
 
 ul.post-list {
   font-size: 15px;
+}
+
+ul.todo-list {
+  font-size: 15px;
+  list-style-type: none;
+  list-style-position: outside;
+}
+
+li.not-started::before {
+  content: "\f111";
+  color: var(--blue-light);
+  font-size: 15px;
+  font: var(--fa-font-regular);
+}
+
+li.in-progress::before {
+  content: "\f042";
+  color: var(--blue-light);
+  font-size: 15px;
+  font: var(--fa-font-solid);
+}
+
+li.complete::before {
+  content: "\f111";
+  color: var(--blue-light);
+  font-size: 15px;
+  font: var(--fa-font-solid);
 }
 
 p.subtitle {
@@ -669,6 +696,33 @@ td, th {
   font-size: 14px;
 }
 
+.features {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+}
+
+.features > span {
+  background-color: var(--purple-light);
+  padding: 3px;
+  border: 1px solid var(--magenta);
+}
+
+.features > span > a {
+  color: var(--blue-mid-dark);
+}
+
+.features > span > i {
+  color: var(--magenta-mid-dark);
+}
+
+.challenge-navigation {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
 
 @media (width > 400px) {
   #terminal {

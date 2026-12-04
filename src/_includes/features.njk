@@ -1,0 +1,5 @@
+<div class="features">
+    {% for feature in featured %}
+        <span class="feature"><i class="{{ feature.icon }}"></i> <a href="{{ feature.url }}">{{ feature.name }}</a> <i class="{{ feature.icon }}"></i>
+    {% endfor %}
+</div>
