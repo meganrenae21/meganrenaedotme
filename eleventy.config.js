@@ -1,6 +1,8 @@
 import markdownIt from "markdown-it"
 import markdownItAttrs from "markdown-it-attrs"
 import markdownItBracketedSpans from 'markdown-it-bracketed-spans'
+import sub from 'markdown-it-sub';
+import sup from 'markdown-it-sup';
 import { footnote } from "@mdit/plugin-footnote";
 import { container } from "@mdit/plugin-container"
 import { DateTime } from "luxon";
@@ -125,7 +127,7 @@ export default function (eleventyConfig) {
         allowedAttributes: []
     }).use(footnote).use(container, {
         name: "embed-modal"
-    });
+    }).use(sub).use(sup);
 
     eleventyConfig.setLibrary("md", markdownLib)
 
