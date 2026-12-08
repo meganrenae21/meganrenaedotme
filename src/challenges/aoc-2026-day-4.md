@@ -1,6 +1,6 @@
 ---
 date: 2026-12-04
-status: complete
+status: completed
 subtitle: "Perilous Pier"
 layout: altpage.njk
 permalink: /aoc-2026-day-4/
