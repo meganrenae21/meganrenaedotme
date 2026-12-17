@@ -12,7 +12,7 @@ entry: 2
 
 ### Day 2: Fulminating Farmland
 
-[Link to Day 2](https://adventofcode.com/2026/day/2)
+[Link to Day 2](https://adventofcode.com/2026/day/2){.external-link}
 
 #### Problem One
 

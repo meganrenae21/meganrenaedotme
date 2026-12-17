@@ -12,7 +12,7 @@ entry: 1
 
 ### Day 1: Dusty Shed
 
-[Link to Day 1](https://adventofcode.com/2026/day/1)
+[Link to Day 1](https://adventofcode.com/2026/day/1){.external-link}
 
 #### Problem One
 

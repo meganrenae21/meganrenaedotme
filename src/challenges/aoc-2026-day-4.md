@@ -1,6 +1,6 @@
 ---
 date: 2026-12-04
-status: completed
+status: complete
 subtitle: "Perilous Pier"
 layout: altpage.njk
 permalink: /aoc-2026-day-4/
@@ -12,7 +12,7 @@ entry: 4
 
 ### Day 4: Perilous Pier
 
-[Link to Day 4](https://adventofcode.com/2026/day/4)
+[Link to Day 4](https://adventofcode.com/2026/day/4){.external-link}
 
 #### Problem
 

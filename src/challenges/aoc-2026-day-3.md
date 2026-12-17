@@ -12,7 +12,7 @@ entry: 3
 
 ### Day 3: Foggy Forest
 
-[Link to Day 3](https://adventofcode.com/2026/day/3)
+[Link to Day 3](https://adventofcode.com/2026/day/3){.external-link}
 
 #### Problem One
 
